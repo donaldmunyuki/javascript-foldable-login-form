@@ -2,7 +2,7 @@
 
 A clean, responsive, and interactive HTML/CSS/JavaScript project demonstrating a foldable login and registration UI. Perfect for learning modern form UI techniques, CSS transitions, and basic frontend validation.
 
-## ⭐ Features
+## Features
 
 - Two-panel foldable form interface (Login and Register)
 - Smooth transformation animations between modes
@@ -11,7 +11,7 @@ A clean, responsive, and interactive HTML/CSS/JavaScript project demonstrating a
 - Custom styles in style.css
 - Interaction logic in script.js
 
-## 📁 Project Structure
+## Project Structure
 
 - index.html — main HTML structure and markup
 - style.css — styles for layout, responsiveness, and transitions
@@ -19,7 +19,7 @@ A clean, responsive, and interactive HTML/CSS/JavaScript project demonstrating a
 - images/ — optional assets (icons or background images)
 - README.md — project documentation (you are here)
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -43,13 +43,13 @@ pm install -g http-server
   - http-server --port 8000
   - Visit http://localhost:8000
 
-## 🛠️ Customization
+## Customization
 
 - Update colors and fonts in style.css
 - Adjust form fields and placeholders in index.html
 - Extend validation logic in script.js
 
-## 🧩 JavaScript Validation Behavior
+## JavaScript Validation Behavior
 
 - Login:
   - Email and password required
@@ -62,12 +62,14 @@ pm install -g http-server
 
 > Note: This is front-end-only validation for demo purposes. Always validate again on server side before production use.
 
-## 📌 Notes
+## Notes
 
 - This project is a UI demo, not a full auth system.
 - For production, connect to your auth API or service (OAuth, JWT, Firebase, Auth0, etc.).
 
-## 📝 License
+## License
+
+- MIT License
 
 MIT License. Feel free to use, adapt, and share.
 
